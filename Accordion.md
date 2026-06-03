@@ -1,22 +1,4 @@
-## SQL2 query
-```
-SELECT page.[jcr:path]
-FROM [cq:Page] AS page
-INNER JOIN [cq:PageContent] AS content
-  ON ISCHILDNODE(content, page)
-INNER JOIN [nt:base] AS comp
-  ON ISDESCENDANTNODE(comp, content)
-WHERE ISDESCENDANTNODE(page, '/content/lundbeck/neurology')
-  AND NAME(content) = 'jcr:content'
-  AND comp.[sling:resourceType] IN (
-    'sabril/components/content/accordion',
-    'lundbeck-common/components/core/wcm/accordion',
-    'vyeptihcp/components/content/hcp-breakfree/accordion',
-    'vyeptidtc/components/accordion',
-    'vyeptidtc/components/VyeptiDTCOverhaul/accordion'
-  )
 
-```
 ## paths matching
 
 * /content/lundbeck/neurology/sabril/sabril/en/pages/home/about/taking-sabril
