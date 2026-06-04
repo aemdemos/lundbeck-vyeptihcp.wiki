@@ -15,6 +15,7 @@
 * /content/lundbeck/neurology/vyepti/vyepti/language-masters/en/vyepti-faq
 * /content/lundbeck/neurology/vyepti/vyepti/language-masters/en/downloadable-resources
 * /content/lundbeck/neurology/vyepti/vyepti/en_us/financial-assistance
+* /content/lundbeck/neurology/vyepti/vyepti/en_us/vyepti-faq
 * /content/lundbeck/neurology/vyepti/vyepti/en_us/downloadable-resources
 
 
@@ -37,4 +38,3 @@ AND comp.[sling:resourceType] IN (
 'vyeptidtc/components/VyeptiDTCOverhaul/accordion'  
 )
 ```
-* /content/lundbeck/neurology/vyepti/vyepti/en_us/vyepti-faq
