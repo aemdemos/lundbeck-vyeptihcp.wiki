@@ -18,7 +18,7 @@
 * /content/lundbeck/neurology/vyepti/vyepti/en_us/downloadable-resources
 
 
-In crxde, used /content/lundbeck/neurology as the path, with this query:
+In crxde, used this sql2 query:
 
 ```
   SELECT page.[jcr:path]  
