@@ -52,3 +52,12 @@ AND comp.[sling:resourceType] IN (
 'lundbeck-common/components/content/heroimage'
 )
 ```
+## Random Hero Banner (container)
+
+/content/lundbeck/neurology/northera/northera/en/home
+
+That's the only page. The component path is lundbeck-common/components/core/wcm/random-hero.
+
+--
+
+
