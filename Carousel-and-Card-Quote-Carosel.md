@@ -1,22 +1,22 @@
 ## page paths
 
-/content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/tab/chronic/primary-endpoint/primary-endpoint
-/content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/tab/powerful-response/PRIMARY-ENDPOINT/master
-/content/experience-fragments/lundbeck/neuro/northera/northera/hero-banner/hero-banner
-/content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/tab/powerful-response/Sustained-Improvement/master
-/content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/tab/powerful-response/powerful-response(100percentage)/master
-/content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/tab/powerful-response/powerful-Response(month1)/master
-/content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/tab/powerful-response/POWERFUL-75-RESPONSE/master
-/content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/tab/powerful-response/POWERFUL-50-RESPONSE/master
-/content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/tab/powerful-response/FAST-BENEFIT-AS-SOON-AS-DAY-1/master
-/content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/tab/chronic/powerfulresponse(months0)/master
-/content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/tab/chronic/POWERFUL-50-RESPONSE0/master
-/content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/tab/chronic/powerful-Response(month1)/master
-/content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/tab/chronic/patient-reported-outcome/master
-/content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/tab/chronic/fast-benefit-as-soon-as-day-1/fast-benefit-as-soon-as-day-1
-/content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/tab/chronic/powerful-100-response/master
-/content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/tab/chronic/sustained-improvement/master
-/content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/tab/chronic/sustained-reduced/master
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/tab/chronic/primary-endpoint/primary-endpoint
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/tab/powerful-response/PRIMARY-ENDPOINT/master
+* /content/experience-fragments/lundbeck/neuro/northera/northera/hero-banner/hero-banner
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/tab/powerful-response/Sustained-Improvement/master
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/tab/powerful-response/powerful-response(100percentage)/master
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/tab/powerful-response/powerful-Response(month1)/master
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/tab/powerful-response/POWERFUL-75-RESPONSE/master
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/tab/powerful-response/POWERFUL-50-RESPONSE/master
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/tab/powerful-response/FAST-BENEFIT-AS-SOON-AS-DAY-1/master
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/tab/chronic/powerfulresponse(months0)/master
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/tab/chronic/POWERFUL-50-RESPONSE0/master
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/tab/chronic/powerful-Response(month1)/master
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/tab/chronic/patient-reported-outcome/master
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/tab/chronic/fast-benefit-as-soon-as-day-1/fast-benefit-as-soon-as-day-1
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/tab/chronic/powerful-100-response/master
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/tab/chronic/sustained-improvement/master
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/tab/chronic/sustained-reduced/master
 
 query
 
