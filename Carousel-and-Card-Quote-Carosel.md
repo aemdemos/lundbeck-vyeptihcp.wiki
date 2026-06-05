@@ -19,10 +19,12 @@
 * /content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/tab/chronic/sustained-reduced/master
 
 ### Quote card carousel:
-/content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/dtc_overhaul/vyepti-homepage-banner/unprescribed
-/content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/dtc_overhaul/vyepti-homepage-banner/prescribed
-/content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/dtc_overhaul/vyepti-homepage-banner/default
-query
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/dtc_overhaul/vyepti-homepage-banner/unprescribed
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/dtc_overhaul/vyepti-homepage-banner/prescribed
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/dtc_overhaul/vyepti-homepage-banner/default
+
+
+### query
 
 ```
 SELECT page.[jcr:path]  
@@ -46,6 +48,6 @@ AND NAME(content) = 'jcr:content'
 AND comp.[sling:resourceType] IN (  
 'lundbeck-common/components/core/wcm/carousel',
 'vyeptihcp/components/content/carousel',
-'apps/vyeptidtc/components/VyeptiDTCOverhaul/quotescardcarousel'
+'vyeptidtc/components/VyeptiDTCOverhaul/quotescardcarousel'
 )
 ```
