@@ -1,5 +1,5 @@
 ## page paths
-
+### Carousels:
 * /content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/tab/chronic/primary-endpoint/primary-endpoint
 * /content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/tab/powerful-response/PRIMARY-ENDPOINT/master
 * /content/experience-fragments/lundbeck/neuro/northera/northera/hero-banner/hero-banner
@@ -18,6 +18,10 @@
 * /content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/tab/chronic/sustained-improvement/master
 * /content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/tab/chronic/sustained-reduced/master
 
+### Quote card carousel:
+/content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/dtc_overhaul/vyepti-homepage-banner/unprescribed
+/content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/dtc_overhaul/vyepti-homepage-banner/prescribed
+/content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/dtc_overhaul/vyepti-homepage-banner/default
 query
 
 ```
