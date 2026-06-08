@@ -97,7 +97,7 @@ Empty(old):
 
 ***
 
-Broken video (full width)
+Broken video 
 * /content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/modal_videos/vyepti-dosing-and-administration-video/master
 * /content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/modal_videos/real-stories-patient/liquid-commercial
 * /content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/modal_videos/watch-commercial-video/master
@@ -105,7 +105,7 @@ Broken video (full width)
 
 ***
 
-Video (full width)
+Video 
 * /content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/video/industry-therapeutic-update-video/master
 * /content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/video/introducing-vyepti/master
 * /content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/video/vyepti-dosing-and-administration-video/master
