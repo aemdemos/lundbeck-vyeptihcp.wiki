@@ -48,6 +48,8 @@ WHERE (
 
 Examples : 
 
+video + accordion 
+
 * /content/experience-fragments/lundbeck/neuro/northera/northera/lavernes-experience-with-northera/lavernes-experience-with-northera
 * /content/experience-fragments/lundbeck/neuro/northera/northera/why-i-prescribe-northera/why-i-prescribe-northera
 * /content/experience-fragments/lundbeck/neuro/northera/northera/advice-to-others/advice-to-others.html
@@ -60,8 +62,9 @@ Examples :
 
 
 ***
+ 
 
-* /content/lundbeck/neurology/sabril/sabril/en/pages/home/about/taking-sabril* 
+* /content/lundbeck/neurology/sabril/sabril/en/pages/home/about/taking-sabril
 
 <img width="1000" height="auto" alt="Sabril" src="https://github.com/user-attachments/assets/35f62ce4-2151-43c1-b62a-16207784d66b" />
 
