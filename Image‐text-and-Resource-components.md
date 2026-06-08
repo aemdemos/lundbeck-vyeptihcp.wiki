@@ -12,7 +12,7 @@
 * /content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/resource-tiles/office_support/vyepti-reminder-card/master
 * /content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/resource-tiles/resource-library/patient-support-resources/master
 * /content/experience-fragments/lundbeck/neuro/northera/northera/header/header-mobile
-* /content/experience-fragments/lundbeck/neuro/northera/northera/northera-base-blocks/taking-northera
+
 * /content/experience-fragments/lundbeck/neuro/northera/northera/northera-base-blocks/real-northera-stories
 * /content/experience-fragments/lundbeck/neuro/northera/northera/northera-base-blocks/take-the-survey-discussion-with-your-doctor
 * /content/experience-fragments/lundbeck/neuro/northera/northera/northera-base-blocks/financial-assistance
@@ -110,6 +110,7 @@ AND comp.[sling:resourceType] IN (
 'vyeptidtc/components/VyeptiDTCOverhaul/resourcetile'
 )
 ```
+### https://www.northera.com/about-northera/taking-northera
+* /content/experience-fragments/lundbeck/neuro/northera/northera/northera-base-blocks/taking-northera
+<img width="1210" height="337" alt="image" src="https://github.com/user-attachments/assets/7621077f-ef33-4afc-96e6-d9d29a190d97" />
 
-<img width="1210" height="337" alt="image" src="https://github.com/user-attachments/assets/8395fb2f-f8a7-4082-ba8d-56d49fafff64" />
-<img width="1210" height="337" alt="image" src="https://github.com/user-attachments/assets/8395fb2f-f8a7-4082-ba8d-56d49fafff64" />
