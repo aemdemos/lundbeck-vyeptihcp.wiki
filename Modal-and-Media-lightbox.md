@@ -1,0 +1,73 @@
+## pages
+
+/content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/modals/mvp-modal/master
+/content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/modals/real-stories-patient/joseph-real-vyepti-patient-modal
+/content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/modals/real-stories-patient/master
+/content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/modals/real-stories-patient/electra-real-vyepti-patient-modal
+/content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/modals/vyepti-dosing-and-administration-modal/master
+/content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/modals/stay-connected-modal/master
+/content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/modals/stay-connected-modal/enroll-vyepti-go-modal
+/content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/modal_videos/vyepti-dosing-and-administration-video/master
+/content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/modals/real-stories-patient/liquid-commercial-modal
+/content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/modals/watch-our-commercial-homepage/master
+/content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/video/industry-therapeutic-update-video/master
+/content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/video/introducing-vyepti/master
+/content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/video/vyepti-dosing-and-administration-video/master
+/content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/video/electra-patient-testimonial-video/master
+/content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/modal_videos/real-stories-patient/master
+/content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/modal_videos/real-stories-patient/electra-real-vyepti-patient-video
+/content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/modal_videos/real-stories-patient/liquid-commercial
+/content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/modal_videos/real-stories-patient/joseph-real-vyepti-patient-video
+/content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/modal_videos/watch-commercial-video/master
+/content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/modals/real-stories-patient/master2
+/content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/modals/mvp-modal/mvp-mentor-program-modal
+/content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/modals/eligibility-popup-modal/master
+/content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/modal/chanci-home-page-modal/master
+/content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/modal/electra-home-page-modal/master
+/content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/video/master/master
+/content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/modal_videos/real-stories-patient/master2
+/content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/modals/orphan-modal-video/master
+/content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/hcpbreakfree/modal/chanci-home-page-modal/master
+/content/lundbeck/neurology/vyepti/vyeptihcp/en_us/efficacy-and-patient-outcomes
+/content/lundbeck/neurology/vyepti/vyeptihcp/en_us/safety-and-tolerability
+/content/lundbeck/neurology/vyepti/vyeptihcp/en_us/dosing-and-administration
+/content/lundbeck/neurology/vyepti/vyeptihcp/en_us/why-iv-infusion
+/content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/dtc_overhaul/modals/savings-and-support-popup-modal/master
+/content/lundbeck/neurology/vyepti/vyeptihcp/en_us/real-vyepti-experience
+/content/lundbeck/neurology/vyepti/vyeptihcp/en_us/access-vyepti
+/content/lundbeck/neurology/vyepti/vyeptihcp/en_us/infusion-locator
+
+### query
+````
+SELECT page.[jcr:path]  
+FROM [cq:Page] AS page  
+INNER JOIN [cq:PageContent] AS content  
+ON ISCHILDNODE(content, page)  
+INNER JOIN [nt:base] AS comp  
+ON ISDESCENDANTNODE(comp, content)  
+WHERE (  
+ISDESCENDANTNODE(page, '/content/lundbeck/neurology/onfi/onfi')  
+OR ISDESCENDANTNODE(page, '/content/lundbeck/misc/medicalinfo/us/en')  
+OR ISDESCENDANTNODE(page, '/content/lundbeck/neurology/northera/northera')  
+OR ISDESCENDANTNODE(page, '/content/lundbeck/neurology/sabril')  
+OR ISDESCENDANTNODE(page, '/content/lundbeck/neurology/xenazine')  
+OR ISDESCENDANTNODE(page, '/content/lundbeck/neurology/vyepti/vyeptihcp/en_us')  
+OR ISDESCENDANTNODE(page, '/content/lundbeck/misc/medicalinfo/us/en')  
+OR ISDESCENDANTNODE(page, '/content/experience-fragments/lundbeck/neurology/vyepti')  
+OR ISDESCENDANTNODE(page, '/content/experience-fragments/lundbeck/neuro/northera/northera')  
+)  
+AND NAME(content) = 'jcr:content'  
+AND comp.[sling:resourceType] IN (
+'vyeptidtc/components/mediaLightbox',
+'vyeptihcp/components/content/mediaLightbox',
+'vyeptidtc/components/VyeptiDTCOverhaul/mediaLightbox',
+'lundbeck-common/components/content/common/video',
+'vyeptihcp/components/content/hcp-breakfree/mediaLightbox',
+'vyeptidtc/components/emailmodal',
+'medicalinfo/components/interstitialmodal',
+'vyeptidtc/components/interstitialmodal',
+'vyeptihcp/components/content/hcp-breakfree/interstitialmodal',
+'yeptidtc/components/VyeptiDTCOverhaul/popupinterstitialmodal',
+'vyeptidtc/components/VyeptiDTCOverhaul/resourcemodal'
+)
+```
