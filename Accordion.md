@@ -71,6 +71,8 @@ Example :
 
 ***
 
+Tabs with accordion and card
+
 * /content/lundbeck/neurology/vyepti/vyeptihcp/en_us/efficacy-and-patient-outcomes
 
 <img width="1000" height="auto" alt="300 mg dara" src="https://github.com/user-attachments/assets/0290cbd9-108e-4717-9146-03a911890357" />
