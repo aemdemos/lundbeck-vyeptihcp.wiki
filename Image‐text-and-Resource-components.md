@@ -110,3 +110,6 @@ AND comp.[sling:resourceType] IN (
 'vyeptidtc/components/VyeptiDTCOverhaul/resourcetile'
 )
 ```
+
+<img width="1210" height="337" alt="image" src="https://github.com/user-attachments/assets/8395fb2f-f8a7-4082-ba8d-56d49fafff64" />
+<img width="1210" height="337" alt="image" src="https://github.com/user-attachments/assets/8395fb2f-f8a7-4082-ba8d-56d49fafff64" />
