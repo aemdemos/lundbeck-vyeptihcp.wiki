@@ -71,3 +71,55 @@ AND comp.[sling:resourceType] IN (
 'vyeptidtc/components/VyeptiDTCOverhaul/resourcemodal'
 )
 ```
+
+***
+
+
+Empty(old): 
+
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/modals/mvp-modal/master 
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/modals/mvp-modal/mvp-mentor-program-modal
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/modals/real-stories-patient/joseph-real-vyepti-patient-modal
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/modals/real-stories-patient/electra-real-vyepti-patient-modal
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/modals/real-stories-patient/master.html
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/modals/real-stories-patient/liquid-commercial-modal
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/modals/real-stories-patient/master2
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/modals/vyepti-dosing-and-administration-modal/master
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/modals/stay-connected-modal/master
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/modals/stay-connected-modal/enroll-vyepti-go-modal
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/modals/real-stories-patient/liquid-commercial-modal
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/modals/watch-our-commercial-homepage/master
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/modals/eligibility-popup-modal/master
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/modal_videos/real-stories-patient/master2
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/modals/orphan-modal-video/master
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/dtc_overhaul/modals/savings-and-support-popup-modal/master
+
+
+***
+
+Broken video (full width)
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/modal_videos/vyepti-dosing-and-administration-video/master
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/modal_videos/real-stories-patient/liquid-commercial
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/modal_videos/watch-commercial-video/master
+
+
+***
+
+Video (full width)
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/video/industry-therapeutic-update-video/master
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/video/introducing-vyepti/master
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/video/vyepti-dosing-and-administration-video/master
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/video/electra-patient-testimonial-video/master
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/modal_videos/real-stories-patient/master
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/modal_videos/real-stories-patient/electra-real-vyepti-patient-video
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/modal_videos/real-stories-patient/joseph-real-vyepti-patient-video
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/modal/chanci-home-page-modal/master
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/modal/electra-home-page-modal/master
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/video/master/master
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/modal_videos/real-stories-patient/master2
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/hcpbreakfree/modal/chanci-home-page-modal/master
+
+
+Example 
+<img width="1000" height="auto" alt="Dawn C Buse" src="https://github.com/user-attachments/assets/8970be64-ccb6-4e7a-b857-d835f4e6016d" />
+
