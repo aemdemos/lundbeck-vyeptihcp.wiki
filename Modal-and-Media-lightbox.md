@@ -73,8 +73,6 @@ AND comp.[sling:resourceType] IN (
 ```
 
 
-
-
 Empty(old): 
 
 * /content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/modals/mvp-modal/master 
