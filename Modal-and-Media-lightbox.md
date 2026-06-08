@@ -70,7 +70,7 @@ AND comp.[sling:resourceType] IN (
 'yeptidtc/components/VyeptiDTCOverhaul/popupinterstitialmodal',
 'vyeptidtc/components/VyeptiDTCOverhaul/resourcemodal'
 )
-```
+````
 
 =========
 
@@ -122,4 +122,7 @@ Video (full width)
 
 Example 
 <img width="1000" height="auto" alt="Dawn C Buse" src="https://github.com/user-attachments/assets/8970be64-ccb6-4e7a-b857-d835f4e6016d" />
+
+
+
 
