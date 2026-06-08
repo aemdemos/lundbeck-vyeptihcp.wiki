@@ -47,7 +47,6 @@ WHERE (
 
 
 
-Examples : 
 
 video + accordion 
 
@@ -59,6 +58,7 @@ video + accordion
 * /content/lundbeck/neurology/northera/northera/en/home/about-northera/how-northera-works.html
 * /content/lundbeck/neurology/northera/northera/en/home/about-northera/taking-northera.html
 
+Example : 
 <img width="1000" height="auto" alt="Text Bil - Parkinson&#39;s disease patient with symptomatic nOH" src="https://github.com/user-attachments/assets/bf8efcac-3261-4fe1-a0c0-31ab4bbf32fb" />
 
 
