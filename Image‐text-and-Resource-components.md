@@ -77,6 +77,12 @@
 * /content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/dtc_overhaul/vyepti-homepage-banner/default
 * /content/lundbeck/neurology/sabril/sabril/en/pages/home
 
+### https://www.northera.com/about-northera/taking-northera
+* /content/experience-fragments/lundbeck/neuro/northera/northera/northera-base-blocks/taking-northera
+<img width="1210" height="337" alt="image" src="https://github.com/user-attachments/assets/7621077f-ef33-4afc-96e6-d9d29a190d97" />
+
+
+
 ### query
 
 ```
@@ -111,7 +117,5 @@ AND comp.[sling:resourceType] IN (
 )
 ```
 
-### https://www.northera.com/about-northera/taking-northera
-* /content/experience-fragments/lundbeck/neuro/northera/northera/northera-base-blocks/taking-northera
-<img width="1210" height="337" alt="image" src="https://github.com/user-attachments/assets/7621077f-ef33-4afc-96e6-d9d29a190d97" />
+
 
