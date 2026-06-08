@@ -1,17 +1,18 @@
 
 ## paths matching
 
-* /content/lundbeck/neurology/sabril/sabril/en/pages/home/about/taking-sabril
-* /content/experience-fragments/lundbeck/neuro/northera/northera/lavernes-experience-with-northera/lavernes-experience-with-northera
-* /content/experience-fragments/lundbeck/neuro/northera/northera/why-i-prescribe-northera/why-i-prescribe-northera
-* /content/experience-fragments/lundbeck/neuro/northera/northera/my-dad-story/my-dad-story
-* /content/experience-fragments/lundbeck/neuro/northera/northera/advice-to-others/advice-to-others
-* /content/lundbeck/neurology/vyepti/vyeptihcp/en_us/efficacy-and-patient-outcomes
-* /content/lundbeck/neurology/northera/northera/en/home/symptomatic-neurogenic-orthostatic-hypotension
-* /content/lundbeck/neurology/northera/northera/en/home/about-northera/how-northera-works
-* /content/lundbeck/neurology/northera/northera/en/home/about-northera/taking-northera
-* /content/lundbeck/neurology/vyepti/vyeptihcp/en_us/real-vyepti-experience
-* /content/lundbeck/neurology/vyepti/vyeptihcp/en_us/access-vyepti
+* /content/lundbeck/neurology/sabril/sabril/en/pages/home/about/taking-sabril.html
+* /content/experience-fragments/lundbeck/neuro/northera/northera/lavernes-experience-with-northera/lavernes-experience-with-northera.html
+* /content/experience-fragments/lundbeck/neuro/northera/northera/why-i-prescribe-northera/why-i-prescribe-northera.html
+* /content/experience-fragments/lundbeck/neuro/northera/northera/my-dad-story/my-dad-story.html
+* /content/experience-fragments/lundbeck/neuro/northera/northera/advice-to-others/advice-to-others.html
+* /content/lundbeck/neurology/vyepti/vyeptihcp/en_us/efficacy-and-patient-outcomes.html
+* /content/lundbeck/neurology/northera/northera/en/home/symptomatic-neurogenic-orthostatic-hypotension.html
+* /content/lundbeck/neurology/northera/northera/en/home/about-northera/how-northera-works.html
+* /content/lundbeck/neurology/northera/northera/en/home/about-northera/taking-northera.html
+* /content/lundbeck/neurology/vyepti/vyeptihcp/en_us/real-vyepti-experience.html
+* /content/lundbeck/neurology/vyepti/vyeptihcp/en_us/access-vyepti.html
+* /content/lundbeck/neurology/vyepti/vyepti/en_us/vyepti-mvp-enrollment.html
 
 
 In crxde, used this sql2 query:
