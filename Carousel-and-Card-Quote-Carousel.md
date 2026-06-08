@@ -58,7 +58,7 @@ AND comp.[sling:resourceType] IN (
 
 ## Pending review
 
-class="carouselcontent" - each item from the carousel is not a “slide”, there are no control buttons, and each item is on top of each other. It seems like a broken carousel.
+class="carouselcontent"
 
 <img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/64111c53-a5cd-4480-b03f-c8d3ef655211" />
 
