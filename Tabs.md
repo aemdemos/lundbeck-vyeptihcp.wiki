@@ -1,5 +1,6 @@
 ## Pages
 
+/content/lundbeck/neurology/vyepti/vyepti/en_us/what-to-expect
 /content/lundbeck/neurology/onfi/onfi/en/pages/home/healthcare-professionals
 /content/lundbeck/neurology/vyepti/vyeptihcp/en_us/efficacy-and-patient-outcomes
 
