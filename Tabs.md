@@ -5,7 +5,7 @@
 * /content/lundbeck/neurology/vyepti/vyeptihcp/en_us/efficacy-and-patient-outcomes
 
 ### query
-````
+```
 SELECT page.[jcr:path]  
 FROM [cq:Page] AS page  
 INNER JOIN [cq:PageContent] AS content  
@@ -30,3 +30,24 @@ AND comp.[sling:resourceType] IN (
 'onfihcp/components/content/tab'
 )
 ```
+
+
+* /content/lundbeck/neurology/vyepti/vyepti/en_us/what-to-expect
+https://www.vyepti.com/what-to-expect
+
+<img width="1000" height="auto" alt="image" src="https://github.com/user-attachments/assets/52d1c24e-4219-4b75-a8e6-a93fd913194c" />
+
+***
+
+Tabs with accordion and card 
+
+* /content/lundbeck/neurology/vyepti/vyeptihcp/en_us/efficacy-and-patient-outcomes
+https://www.vyeptihcp.com/efficacy-and-patient-outcomes 
+
+***
+
+Header tabs?
+* /content/lundbeck/neurology/onfi/onfi/en/pages/home/healthcare-professionals
+https://www.onfi.com/healthcare-professionals
+
+<img width="1000" height="auto" alt="image" src="https://github.com/user-attachments/assets/28cfd212-6787-4a7a-92e4-184804393e46" />
