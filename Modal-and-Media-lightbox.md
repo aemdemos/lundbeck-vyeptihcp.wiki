@@ -123,6 +123,47 @@ Video
 Example 
 <img width="1000" height="auto" alt="Dawn C Buse" src="https://github.com/user-attachments/assets/8970be64-ccb6-4e7a-b857-d835f4e6016d" />
 
+***
+
+Modal (interstitial)
+
+* /content/lundbeck/neurology/vyepti/vyeptihcp/en_us/efficacy-and-patient-outcomes
+https://www.vyeptihcp.com/efficacy-and-patient-outcomes
+
+* /content/lundbeck/neurology/vyepti/vyeptihcp/en_us/safety-and-tolerability
+https://www.vyeptihcp.com/safety-and-tolerability
+
+* /content/lundbeck/neurology/vyepti/vyeptihcp/en_us/infusion-locator
+https://www.vyeptihcp.com/infusion-locator
+
+Example:
+
+<img width="1000" height="auto" alt="See access researces → view safecy   tolerabily →" src="https://github.com/user-attachments/assets/907ba407-a669-4580-97e1-2ec4e5bcb047" />
+
+***
+
+Modal (interstitial) +. Video 
+* /content/lundbeck/neurology/vyepti/vyeptihcp/en_us/dosing-and-administration
+https://www.vyeptihcp.com/dosing-and-administration
+
+* /content/lundbeck/neurology/vyepti/vyeptihcp/en_us/why-iv-infusion
+https://www.vyeptihcp.com/why-iv-infusion
+
+* /content/lundbeck/neurology/vyepti/vyeptihcp/en_us/access-vyepti
+https://www.vyeptihcp.com/access-vyepti
+
+Example:
+
+<img width="1000" height="auto" alt="CON RAIN CATIONS" src="https://github.com/user-attachments/assets/e5770c69-fc02-4f1f-bed0-5630ea54a59a" />
+
+***
+
+Video ( columns?)
+* /content/lundbeck/neurology/vyepti/vyeptihcp/en_us/real-vyepti-experience
+https://www.vyeptihcp.com/real-vyepti-experience
+
+<img width="1000" height="auto" alt="image" src="https://github.com/user-attachments/assets/6a7ea27c-b583-4f3f-9cbb-1877319fe99f" />
+
 
 
 
