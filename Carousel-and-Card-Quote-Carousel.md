@@ -51,3 +51,42 @@ AND comp.[sling:resourceType] IN (
 'vyeptidtc/components/VyeptiDTCOverhaul/quotescardcarousel'
 )
 ```
+
+***
+
+# Assessment
+
+## Pending review
+
+class="carouselcontent" - each item from the carousel is not a “slide”, there are no control buttons, and each item is on top of each other. It seems like a broken carousel.
+
+<img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/64111c53-a5cd-4480-b03f-c8d3ef655211" />
+
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/tab/chronic/primary-endpoint/primary-endpoint
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/tab/powerful-response/PRIMARY-ENDPOINT/master
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/tab/powerful-response/Sustained-Improvement/master
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/tab/powerful-response/powerful-response(100percentage)/master
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/tab/powerful-response/powerful-Response(month1)/master
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/tab/powerful-response/POWERFUL-75-RESPONSE/master
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/tab/powerful-response/POWERFUL-50-RESPONSE/master
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/tab/powerful-response/FAST-BENEFIT-AS-SOON-AS-DAY-1/master
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/tab/chronic/powerfulresponse(months0)/master
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/tab/chronic/POWERFUL-50-RESPONSE0/master
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/tab/chronic/powerful-Response(month1)/master
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/tab/chronic/patient-reported-outcome/master
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/tab/chronic/fast-benefit-as-soon-as-day-1/fast-benefit-as-soon-as-day-1
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/tab/chronic/powerful-100-response/master
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/tab/chronic/sustained-improvement/master
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/tab/chronic/sustained-reduced/master
+
+## Carousel with empty slides
+<img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/6702a762-e35c-4695-87ef-b7ffa3a038f0" />
+* /content/experience-fragments/lundbeck/neuro/northera/northera/hero-banner/hero-banner
+
+## Quote card carousel  - carousel with a quote icon, title, text and link button
+
+<img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/c0590b63-a86d-4ff6-8094-25177a0a938c" />
+
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/dtc_overhaul/vyepti-homepage-banner/unprescribed
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/dtc_overhaul/vyepti-homepage-banner/prescribed
+* /content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/dtc_overhaul/vyepti-homepage-banner/default
