@@ -79,7 +79,7 @@
 
 ### query
 
-````
+```
 SELECT page.[jcr:path]  
 FROM [cq:Page] AS page  
 INNER JOIN [cq:PageContent] AS content  
