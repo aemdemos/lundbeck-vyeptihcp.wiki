@@ -110,6 +110,7 @@ AND comp.[sling:resourceType] IN (
 'vyeptidtc/components/VyeptiDTCOverhaul/resourcetile'
 )
 ```
+
 ### https://www.northera.com/about-northera/taking-northera
 * /content/experience-fragments/lundbeck/neuro/northera/northera/northera-base-blocks/taking-northera
 <img width="1210" height="337" alt="image" src="https://github.com/user-attachments/assets/7621077f-ef33-4afc-96e6-d9d29a190d97" />
