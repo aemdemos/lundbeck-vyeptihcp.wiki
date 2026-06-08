@@ -6,6 +6,7 @@ There are only 3
 * /content/lundbeck/neurology/vyepti/vyepti/en_us/home
 <img width="1313" height="841" alt="image" src="https://github.com/user-attachments/assets/6961b613-ec7a-46a3-a2b6-b0828c9bf87a" />
 Code used for this:
+
 ```
 <!--Start - Embed code -->
 <div data-mbox-id="vyepti-banner-swap" id="vyepti-banner-swap" class="cmp__personalized-content-area"></div>
