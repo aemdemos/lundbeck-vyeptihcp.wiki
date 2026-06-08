@@ -32,8 +32,7 @@ AND comp.[sling:resourceType] IN (
 ```
 
 
-* /content/lundbeck/neurology/vyepti/vyepti/en_us/what-to-expect
-https://www.vyepti.com/what-to-expect
+* /content/lundbeck/neurology/vyepti/vyepti/en_us/what-to-expect (https://www.vyepti.com/what-to-expect)
 
 <img width="1000" height="auto" alt="image" src="https://github.com/user-attachments/assets/52d1c24e-4219-4b75-a8e6-a93fd913194c" />
 
@@ -42,12 +41,12 @@ https://www.vyepti.com/what-to-expect
 Tabs with accordion and card 
 
 * /content/lundbeck/neurology/vyepti/vyeptihcp/en_us/efficacy-and-patient-outcomes
-https://www.vyeptihcp.com/efficacy-and-patient-outcomes 
+(https://www.vyeptihcp.com/efficacy-and-patient-outcomes) 
 
 ***
 
 Header tabs?
 * /content/lundbeck/neurology/onfi/onfi/en/pages/home/healthcare-professionals
-https://www.onfi.com/healthcare-professionals
+(https://www.onfi.com/healthcare-professionals)
 
 <img width="1000" height="auto" alt="image" src="https://github.com/user-attachments/assets/28cfd212-6787-4a7a-92e4-184804393e46" />
