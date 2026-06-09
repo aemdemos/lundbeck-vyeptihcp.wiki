@@ -164,6 +164,13 @@ https://www.vyeptihcp.com/real-vyepti-experience
 
 <img width="1000" height="auto" alt="image" src="https://github.com/user-attachments/assets/6a7ea27c-b583-4f3f-9cbb-1877319fe99f" />
 
+***
+modal
+* /content/lundbeck/misc/medicalinfo/us/en/hcp/medical-inquiry-thank-you 
+
+<img width="1000" height="auto" alt="image" src="https://github.com/user-attachments/assets/5c598d23-6451-4ca5-8556-f4dd47d595fb" />
+
+
 
 
 
