@@ -118,4 +118,62 @@ AND comp.[sling:resourceType] IN (
 ```
 
 
+***
 
+Text link + hover 
+
+* /content/experience-fragments/lundbeck/neuro/northera/northera/northera-base-blocks/financial_assistance-people_commercial_insurance
+* /content/experience-fragments/lundbeck/neuro/northera/northera/northera-base-blocks/how-does-northera-work
+* /content/experience-fragments/lundbeck/neuro/northera/northera/northera-base-blocks/real-northera-stories
+* /content/experience-fragments/lundbeck/neuro/northera/northera/northera-base-blocks/take-the-survey-discussion-with-your-doctor
+* /content/experience-fragments/lundbeck/neuro/northera/northera/northera-base-blocks/financial-assistance
+* /content/experience-fragments/lundbeck/neuro/northera/northera/northera-base-blocks/become-an-noh-champion
+* /content/experience-fragments/lundbeck/neuro/northera/northera/northera-base-blocks/find-an-noh-specialist
+* /content/experience-fragments/lundbeck/neuro/northera/northera/northera-base-blocks/stay-informed
+* /content/experience-fragments/lundbeck/neuro/northera/northera/northera-base-blocks/understanding-symptomatic-nOH
+* /content/experience-fragments/lundbeck/neuro/northera/northera/northera-base-blocks/suffering-from-symptomati-noh
+* /content/experience-fragments/lundbeck/neuro/northera/northera/northera-base-blocks/dedicated-team
+* /content/experience-fragments/lundbeck/neuro/northera/northera/northera-base-blocks/team-can-make-big-difference
+* /content/experience-fragments/lundbeck/neuro/northera/northera/northera-base-blocks/receiving-prescription
+
+<img width="1000" height="auto" alt="Financial assistance for people with commercial insurance" src="https://github.com/user-attachments/assets/08e38945-8fad-4d2c-b050-bdca4ddc518b" />
+
+***
+
+Text link & button with hover effect 
+
+/content/lundbeck/neurology/northera/northera/en/home/patient-support
+/content/experience-fragments/lundbeck/neuro/northera/northera/northera-base-blocks/financial_assistance-people_commercial_insurance
+
+<img width="1000" height="auto" alt="with your doctor about options" src="https://github.com/user-attachments/assets/e96e449d-f318-45e6-b88c-1e7e47638f9f" />
+
+***
+
+Text + img 
+
+/content/experience-fragments/lundbeck/neurology/vyepti/vyepti/tab/Safety/after-treatement/master
+/content/experience-fragments/lundbeck/neurology/vyepti/vyepti/tab/Safety/during-treatement/master
+/content/experience-fragments/lundbeck/neurology/vyepti/vyepti/tab/Safety/safety/master
+
+<img width="1000" height="auto" alt="Pasted Graphic 3" src="https://github.com/user-attachments/assets/d0281970-074b-4d81-a0c6-64b9ec2f01ca" />
+
+***
+
+Image link
+
+/content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/resource-tiles/vyepti_connect_resou/vyepti-copay-assistance-program-terms-and-conditions/master
+/content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/resource-tiles/office_support/vyepti-letter--notify-clinics/master
+/content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/resource-tiles/office_support/vyepti-letter--notify-patients/master
+/content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/resource-tiles/office_support/vyepti-reminder-card/master
+￼
+<img width="1000" height="auto" alt="Pasted Graphic 6" src="https://github.com/user-attachments/assets/c11492d1-d713-4831-b5ea-d127ac1325c6" />
+
+***
+
+Tile img 
+
+/content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/resource-tiles/resource-library/patient-support-resources/master
+/content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/resource-tiles/vyepti_connect_resou/vyepti-copay-assistance-program-terms-and-conditions1/master
+/content/experience-fragments/lundbeck/neurology/vyepti/vyeptihcp/resource-tiles/vyepti_connect_resou/vyepti-connect-terms-and-conditions/master
+
+<img width="1000" height="auto" alt="Pasted Graphic 7" src="https://github.com/user-attachments/assets/40e7e805-eb45-4f91-bd32-1331a104f872" />
