@@ -15,5 +15,5 @@ Desktop
 <img width="1249" height="315" alt="image" src="https://github.com/user-attachments/assets/31e6c6db-34c5-4465-b98c-da03ebc859ba" />
 
 
-There's only one page using this component.
+There's only one page using this component. HOWEVER, there may be other tables seen in the brands which were created from the Rich Text Editor (since AEM classic authoring allows for that).
 /apps/vyeptidtc/components/VyeptiDTCOverhaul/tablecardoverhaul
