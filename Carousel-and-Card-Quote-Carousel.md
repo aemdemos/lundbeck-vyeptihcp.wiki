@@ -90,3 +90,8 @@ class="carouselcontent"
 * /content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/dtc_overhaul/vyepti-homepage-banner/unprescribed
 * /content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/dtc_overhaul/vyepti-homepage-banner/prescribed
 * /content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/dtc_overhaul/vyepti-homepage-banner/default
+
+Here is an example of when there is just 1:
+https://www.vyepti.com/real-life-impact
+
+<img width="500" height="690" alt="image" src="https://github.com/user-attachments/assets/569b54d2-ad44-4b3f-ba74-f2b379e167fc" />
