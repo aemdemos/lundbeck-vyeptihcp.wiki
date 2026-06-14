@@ -45,8 +45,6 @@ When there are 2, they are 50% wide on desktop:
 <img width="990" height="399" alt="image" src="https://github.com/user-attachments/assets/65568765-43e1-4acd-bc44-51fceeca4375" />
 
 
-<img width="1000" height="249" alt="image" src="https://github.com/user-attachments/assets/201a99b3-37c4-43bf-b0e8-2495f4c0f4a6" />
-
 
 
 ### Query
