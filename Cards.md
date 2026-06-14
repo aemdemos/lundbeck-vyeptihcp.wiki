@@ -29,10 +29,25 @@
 * /content/lundbeck/misc/medicalinfo/us/en/patient/home
 * /content/lundbeck/misc/medicalinfo/us/en/hcp/medical-inquiry-thank-you
 * /content/lundbeck/misc/medicalinfo/us/en/hcp/home
+* /content/lundbeck/neurology/sabril/sabril/en/pages/home
+
+## vyepti.com home page
+https://www.vyepti.com/
 * /content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/dtc_overhaul/vyepti-homepage-banner/unprescribed
 * /content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/dtc_overhaul/vyepti-homepage-banner/prescribed
 * /content/experience-fragments/lundbeck/neurology/vyepti/vyepti/dtc/dtc_overhaul/vyepti-homepage-banner/default
-* /content/lundbeck/neurology/sabril/sabril/en/pages/home
+
+### card (no image) 
+When there is only 1 card, on desktop it is 100% wide:
+<img width="1165" height="232" alt="image" src="https://github.com/user-attachments/assets/e6d70ca7-458a-45bd-a2bf-77d96e958531" />
+
+When there are 2, they are 50% wide on desktop:
+<img width="990" height="399" alt="image" src="https://github.com/user-attachments/assets/65568765-43e1-4acd-bc44-51fceeca4375" />
+
+
+<img width="1000" height="249" alt="image" src="https://github.com/user-attachments/assets/201a99b3-37c4-43bf-b0e8-2495f4c0f4a6" />
+
+
 
 ### Query
 ```
