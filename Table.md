@@ -1,6 +1,19 @@
 ## Page
-/content/lundbeck/neurology/vyepti/vyepti/en_us/why-iv-treatment
 https://www.vyepti.com/why-iv-treatment
+
+/content/lundbeck/neurology/vyepti/vyepti/en_us/why-iv-treatment
+
+Note the differences in mobile vs. desktop
+
+Mobile
+
+<img width="614" height="357" alt="image" src="https://github.com/user-attachments/assets/d04c66cc-126b-434c-ae61-f1cdfd4b6a30" />
+
+
+Desktop
+
+<img width="1249" height="315" alt="image" src="https://github.com/user-attachments/assets/31e6c6db-34c5-4465-b98c-da03ebc859ba" />
+
 
 There's only one page using this component.
 /apps/vyeptidtc/components/VyeptiDTCOverhaul/tablecardoverhaul
