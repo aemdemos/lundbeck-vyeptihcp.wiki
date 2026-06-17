@@ -1,7 +1,10 @@
 ## Pages
 
 * /content/lundbeck/neurology/vyepti/vyepti/en_us/what-to-expect
-* /content/lundbeck/neurology/onfi/onfi/en/pages/home/healthcare-professionals (there's only 1 "tab" named "PRIMARY ENDPOINT" that doesn't need to be a tab.
+
+* /content/lundbeck/neurology/onfi/onfi/en/pages/home/healthcare-professionals (there's only 1 "tab" named "PRIMARY ENDPOINT" that doesn't need to be a tab) https://www.onfi.com/healthcare-professionals
+<img width="710" height="459" alt="image" src="https://github.com/user-attachments/assets/e0cae187-a47f-42d9-a7aa-a686a9c3af5d" />
+
 * /content/lundbeck/neurology/vyepti/vyeptihcp/en_us/efficacy-and-patient-outcomes
 
 ### query
